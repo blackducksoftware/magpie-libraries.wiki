@@ -1,0 +1,1 @@
+Pre-release builds (e.g. any version with a "-") will be scrubbed for the previous version at release time. For example, when 0.3.0 was released, all 0.2.z-p releases were purged.
